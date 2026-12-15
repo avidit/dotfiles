@@ -18,6 +18,7 @@ Managed with stow — each subdirectory mirrors the desired layout under `$HOME`
 | `ghostty/` | [Ghostty](https://ghostty.org/) | [`ghostty/.config/ghostty/config.ghostty`](ghostty/.config/ghostty/config.ghostty) | [`~/.config/ghostty/config.ghostty`](ghostty/.config/ghostty/config.ghostty) |
 | `git/` | [git](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration) | [`git/.gitconfig`](git/.gitconfig) | [`~/.gitconfig`](git/.gitconfig) |
 | `git/` | [gitignore](https://git-scm.com/docs/gitignore) (global) | [`git/.gitignore_global`](git/.gitignore_global) | [`~/.gitignore_global`](git/.gitignore_global) |
+| `herdr-core/` | [herdr-core](https://herdr.dev/core) | [`herdr-core/.config/herdr-core/config.toml`](herdr-core/.config/herdr-core/config.toml) | [`~/.config/herdr-core/config.toml`](herdr-core/.config/herdr-core/config.toml) |
 | `starship/` | [starship](https://starship.rs/) | [`starship/.config/starship.toml`](starship/.config/starship.toml) | [`~/.config/starship.toml`](starship/.config/starship.toml) |
 | `tmux/` | [tmux](https://tmux.github.io) | [`tmux/.tmux.conf`](tmux/.tmux.conf) | [`~/.tmux.conf`](tmux/.tmux.conf) |
 | `vim/` | [vim](https://vim.sourceforge.io/) | [`vim/.vimrc`](vim/.vimrc) | [`~/.vimrc`](vim/.vimrc) |

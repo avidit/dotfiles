@@ -4,12 +4,12 @@ endif
 
 DOTFILES := $(patsubst %/,%,$(dir $(abspath $(lastword $(MAKEFILE_LIST)))))
 
-STOW_FOLDERS := bash env git tmux fish starship vim brewfile zsh ghostty
+STOW_FOLDERS := bash env git herdr-core tmux fish starship vim brewfile zsh ghostty
 
 .DEFAULT_GOAL := help
 
 .PHONY: all install-dotfiles uninstall-dotfiles help \
-        install-homebrew install-homebrew-packages \
+        install-homebrew install-homebrew-packages dump-homebrew-packages \
         set-fish-as-default-shell install-fisher install-fish-plugins \
         install-winget-packages \
         install-powershell-modules install-powershell-profile
@@ -30,6 +30,7 @@ help: ## Show available targets
 	@echo "  uninstall-dotfiles           Remove symlinks"
 	@echo "  install-homebrew             Install Homebrew"
 	@echo "  install-homebrew-packages    Install Homebrew bundle packages"
+	@echo "  dump-homebrew-packages       Update the Homebrew Brewfile from installed packages"
 	@echo "  set-fish-as-default-shell    Set fish as the default shell"
 	@echo "  install-fisher               Install Fisher plugin manager"
 	@echo "  install-fish-plugins         Install fish plugins"
@@ -93,6 +94,10 @@ install-homebrew: ## Install Homebrew
 install-homebrew-packages: install-homebrew ## Install Homebrew bundle packages
 	@echo "==> Installing Homebrew packages..."
 	brew bundle install --file "$(DOTFILES)/brewfile/.config/brewfile/Brewfile"
+
+dump-homebrew-packages: ## Update the Homebrew Brewfile from installed packages
+	@echo "==> Updating Homebrew Brewfile..."
+	brew bundle dump --file "$(DOTFILES)/brewfile/.config/brewfile/Brewfile" --force
 
 set-fish-as-default-shell: ## Set fish as the default shell
 	@echo "==> Setting fish as default shell..."
