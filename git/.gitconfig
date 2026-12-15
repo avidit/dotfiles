@@ -2,14 +2,14 @@
 	name = Aabishkar KC
 	email = aabishkar@gmail.com
 	signingkey = ~/.ssh/id_ed25519.pub
-[credential]
-	helper = osxkeychain
 [gpg]
 	format = ssh
 [gpg "ssh"]
 	allowedSignersFile = ~/.ssh/allowed_signers
 [commit]
 	gpgsign = true
+[credential]
+	helper = osxkeychain
 [core]
 	autocrlf = input
 	editor = vim
@@ -20,21 +20,21 @@
 [delta]
 	navigate = true
 	side-by-side = true
-[merge]
-	conflictstyle = diff3
 [diff]
 	colorMoved = default
+[merge]
+	conflictstyle = diff3
 [mergetool]
 	keepBackup = true
-[help]
-	autocorrect = 1
-[log]
-	abbrevCommit = true
-	decorate = true
 [format]
 	pretty = %C(yellow)%h%C(white)%d%Creset %s %C(cyan)(%cr) %C(bold blue)<%an>%Creset
 [color]
 	ui = auto
+[log]
+	abbrevCommit = true
+	decorate = true
+[help]
+	autocorrect = 1
 [alias]
 	co = checkout
 	cm = commit
@@ -44,9 +44,20 @@
 	am = commit --amend -a
 	gr = log --graph
 	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit -n 10
-[push]
-	default = current
-[safe]
-	directory = *
+	new = "!f() { git fetch origin && git switch --no-track -c \"$1\" origin/main; }; f"
 [init]
 	defaultBranch = main
+[safe]
+	directory = *
+[remote]
+	pushDefault = origin
+[fetch]
+	prune = true
+[push]
+	default = current
+	autoSetupRemote = true
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
