@@ -1,114 +1,293 @@
-tap "alexstrnik/browserino"
+tap "alexstrnik/browserino", "https://github.com/AlexStrNik/homebrew-Browserino"
+tap "atlassian/acli"
 tap "hashicorp/tap"
 tap "music-assistant/tap"
+tap "swiftvm-app/tap"
+# Simple, modern, secure file encryption
+brew "age"
+# Codec library for encoding and decoding AV1 video streams
 brew "aom"
+# Perf monitoring CLI tool for Apple Silicon
 brew "asitop"
+# Shell extension to jump to frequently used directories
+brew "autojump"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Microsoft Azure CLI 2.0
 brew "azure-cli"
+# Programmable completion for Bash 4.2+
 brew "bash-completion@2"
-brew "beads"
-brew "git-delta"
+# Toolchain of the web
+brew "biome"
+# Create and run Linux containers using lightweight virtual machines
+brew "container"
+# Load/unload environment variables based on $PWD
 brew "direnv"
+# Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
+# Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
+# Infamous electronic fortune-cookie generator
 brew "fortune"
+# GitHub command-line tool
 brew "gh"
+# Distributed revision control system
 brew "git"
-brew "unbound"
+# Highly customizable changelog generator
+brew "git-cliff"
+# Syntax-highlighting pager for git and diff output
+brew "git-delta"
+# Git extension for versioning large files
+brew "git-lfs"
+# GNU Transport Layer Security (TLS) Library
 brew "gnutls"
+# Open source programming language to build simple/reliable/efficient software
 brew "go"
+# GNU grep, egrep and fgrep
 brew "grep"
+# OpenType text shaping engine
 brew "harfbuzz"
-brew "openjdk"
-brew "groovy"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
+# Improved top (interactive process viewer)
 brew "htop"
+# Tools and libraries to manipulate images in select formats
 brew "imagemagick"
+# Dex to Java decompiler
+brew "jadx"
+# Command-line interface for JFrog products
 brew "jfrog-cli"
+# New file format for still image compression
 brew "jpeg-xl"
+# Lightweight and flexible command-line JSON processor
 brew "jq"
+# Domain specific configuration language for defining JSON data
 brew "jsonnet"
-brew "libass"
-brew "libusb"
-brew "lsusb"
-brew "mas"
+# Port scanning utility for large networks
 brew "nmap"
-brew "node@22"
+# Self-hosted network scanner and device inventory with a web dashboard
+brew "lan-orangutan"
+# Modern TUI for Makefiles
+brew "lazymake"
+# Subtitle renderer for the ASS/SSA subtitle format
+brew "libass"
+# Library for USB device access
+brew "libusb"
+# List USB devices, just like the Linux lsusb command
+brew "lsusb"
+# Mac App Store command-line interface
+brew "mas"
+# Simple tool to make locally trusted development certificates
+brew "mkcert"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node@22", link: true
+# Tools for one-time password authentication systems
 brew "oath-toolkit"
+# Open Visual Inference And Optimization toolkit for AI inference
 brew "openvino"
-brew "tesseract"
+# Swiss-army knife of markup format conversion
+brew "pandoc"
+# Command-line player for https://pandora.com
 brew "pianobar"
-brew "pnpm"
+# Fast, disk space efficient package manager
+brew "pnpm@10", link: true, pin: true
+# Command-line shell and scripting language
 brew "powershell"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
+# Reverse engineering framework
+brew "radare2"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Tools for Multiple Arcade Machine Emulator
 brew "rom-tools"
+# Display and control your Android device
+brew "scrcpy"
+# Unicode conversion routines, fast
+brew "simdutf"
+# Editor of encrypted files
+brew "sops"
+# Cross-shell prompt for astronauts
 brew "starship"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# User interface to the TELNET protocol
 brew "telnet"
+# Send macOS User Notifications from the command-line
 brew "terminal-notifier"
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
+# Terminal multiplexer
 brew "tmux"
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
+# Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Internet file retriever
 brew "wget"
+# Little beautifier tool for xcodebuild
+brew "xcbeautify"
+# Cross-platform build utility based on Lua
+brew "xmake"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
+# Feature-rich command-line audio/video downloader
 brew "yt-dlp"
+# Shell extension to navigate your filesystem faster
 brew "zoxide"
-brew "hashicorp/tap/packer"
-brew "hashicorp/tap/vault"
+# Software to interact with Atlassian Cloud from the terminal
+brew "atlassian/acli/acli", trusted: true
+# Packer
+brew "hashicorp/tap/packer", trusted: true
+# Vault
+brew "hashicorp/tap/vault", trusted: true
+# Command-line tools for building and debugging Android apps
+cask "android-commandlinetools"
+# Transfer files from and to an Android smartphone
 cask "android-file-transfer"
+# Android SDK component
 cask "android-platform-tools"
-cask "angry-ip-scanner"
-cask "alexstrnik/browserino/browserino"
+# Browserino is a tiny browser selector for MacOS written in SwiftUI
+cask "alexstrnik/browserino/browserino", trusted: true
+# Open source IDE for exploring and testing APIs
+cask "bruno"
+# E-books management software
 cask "calibre"
+# OpenAI's official ChatGPT desktop app
 cask "chatgpt"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
 cask "claude-code"
-cask "commander-one"
+# Brings the power of Copilot coding agent directly to your terminal
 cask "copilot-cli"
+# UI for creating Windows installer ISO from UUPDump
 cask "crystalfetch"
-cask "cursor"
+# Server and cloud storage browser
+cask "cyberduck"
+# Browser for SQLite databases
+cask "db-browser-for-sqlite"
+# App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Developer platform
 cask "dotnet-sdk"
-cask "firefox"
+# Developer platform
+cask "dotnet-sdk@10", pin: true
+# Cross-platform Text Expander written in Rust
+cask "espanso"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
+# Web browser
+cask "firefox@nightly"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Hack patched with Nerd Fonts developer icons
+cask "font-hack-nerd-font"
+# Git client
 cask "fork"
-cask "ha-menu"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Desktop client for GitHub repositories
+cask "github"
+# Native client for GitHub Copilot
+cask "github-copilot-app"
+# Web browser
+cask "google-chrome"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
+# Desktop app for terminals and coding agents
+cask "herdr-app"
+# Homebrew's official GUI
+cask "homebrew-app"
+# Communicate with your handheld devices
+cask "kde-connect"
+# Password manager app
 cask "keepassxc"
+# Password manager application and digital vault
 cask "keeper-password-manager"
+# Open-source keystroke visualiser
+cask "keycastr"
+# Tool to show what is persistently installed on the computer
 cask "knockknock"
+# Customise mouse behavior
 cask "linearmouse"
+# Open-source cross-platform alternative to AirDrop
 cask "localsend"
+# Clipboard manager
+cask "maccy"
+# Provides updates to various Microsoft products
 cask "microsoft-auto-update"
+# Multi-platform web browser
 cask "microsoft-edge"
+# Meet, chat, call, and collaborate in just one place
 cask "microsoft-teams"
+# Intercept, modify, replay, save HTTP/S traffic
 cask "mitmproxy"
-cask "mqtt-explorer"
+# Cross-platform MQTT 5.0 Desktop Client
+cask "mqttx"
+# Desktop app for Music Assistant
+cask "music-assistant/tap/music-assistant", trusted: true
+# Music tagger
 cask "musicbrainz-picard"
+# Network diagnostics tool
+cask "network-weather"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# Verify system files structure, run miscellaneous maintenance and more
 cask "onyx"
+# Local-first alternative to Logitech Options+ for HID++ devices
+cask "openlogi"
+# Utility to uninstall apps and remove leftover files from old/uninstalled apps
 cask "pearcleaner"
 cask "powershell"
+# Open-source application manager and system cleaner
 cask "puremac"
+# Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
+# Text editor for code, markup and prose
 cask "sublime-text"
+# Menu bar customization tool
+cask "swiftbar"
+# Run macOS and Linux virtual machines
+cask "swiftvm-app/tap/swiftvm", trusted: true
+# Unpacks archive files
 cask "the-unarchiver"
+# Virtual machines UI using QEMU
 cask "utm"
+# Virtualization tool
+cask "virtualbuddy"
+# Open-source code editor
 cask "visual-studio-code"
+# Multimedia player
 cask "vlc"
+# Scan, monitor, and troubleshoot wireless networks
+cask "wifi-explorer"
+# Connect to Windows
 cask "windows-app"
+# Open-source version of the X.Org X Window System
 cask "xquartz"
+# Full-featured companion app to the YubiKey
 cask "yubico-authenticator"
+# Video communication and virtual meeting platform
 cask "zoom"
-mas "Steam Link", id: 1246969117
 mas "Xcode", id: 497799835
 vscode "actboy168.tasks"
 vscode "anthropic.claude-code"
 vscode "augustocdias.tasks-shell-input"
-vscode "autodesk.adsk-jenkinsls"
+vscode "biomejs.biome"
+vscode "catppuccin.catppuccin-vsc"
+vscode "catppuccin.catppuccin-vsc-icons"
+vscode "catppuccin.catppuccin-vsc-pack"
 vscode "connor4312.nodejs-testing"
 vscode "davidanson.vscode-markdownlint"
-vscode "dbaeumer.vscode-eslint"
 vscode "editorconfig.editorconfig"
-vscode "github.copilot-chat"
 vscode "github.vscode-github-actions"
-vscode "github.vscode-pull-request-github"
 vscode "hashicorp.hcl"
 vscode "mechatroner.rainbow-csv"
 vscode "ms-azuretools.vscode-azureresourcegroups"
@@ -116,15 +295,15 @@ vscode "ms-azuretools.vscode-azurevirtualmachines"
 vscode "ms-dotnettools.csdevkit"
 vscode "ms-dotnettools.csharp"
 vscode "ms-dotnettools.vscode-dotnet-runtime"
+vscode "ms-edgedevtools.vscode-edge-devtools"
 vscode "ms-playwright.playwright"
 vscode "ms-python.debugpy"
 vscode "ms-python.python"
 vscode "ms-python.vscode-pylance"
 vscode "ms-python.vscode-python-envs"
 vscode "petrbroz.vscode-forge-tools"
-vscode "pkief.material-icon-theme"
-vscode "qinjia.seti-icons"
 vscode "redhat.vscode-xml"
 vscode "redhat.vscode-yaml"
 vscode "streetsidesoftware.code-spell-checker"
-go "github.com/agent-ecosystem/skill-validator/cmd/skill-validator"
+vscode "tamasfe.even-better-toml"
+vscode "vitest.explorer"
