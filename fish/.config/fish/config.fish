@@ -65,5 +65,8 @@ test -e $BREW_PREFIX/bin/starship ; and starship init fish | source
 # zoxide
 test -e $BREW_PREFIX/bin/zoxide ; and zoxide init fish | source
 
+# fnm
+test -e $BREW_PREFIX/bin/fnm ; and fnm env --use-on-cd --shell fish | source
+
 # aliases
 alias c='clear'

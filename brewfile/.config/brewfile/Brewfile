@@ -5,6 +5,8 @@ tap "music-assistant/tap"
 tap "swiftvm-app/tap"
 # Simple, modern, secure file encryption
 brew "age"
+# Fast and simple Node.js version manager
+brew "fnm"
 # Codec library for encoding and decoding AV1 video streams
 brew "aom"
 # Perf monitoring CLI tool for Apple Silicon
@@ -276,7 +278,6 @@ cask "xquartz"
 cask "yubico-authenticator"
 # Video communication and virtual meeting platform
 cask "zoom"
-mas "Xcode", id: 497799835
 vscode "actboy168.tasks"
 vscode "anthropic.claude-code"
 vscode "augustocdias.tasks-shell-input"

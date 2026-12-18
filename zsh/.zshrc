@@ -23,8 +23,8 @@ test -f "$BREW_PREFIX/bin/starship" && eval "$(starship init zsh)"
 # zoxide
 test -f "$BREW_PREFIX/bin/zoxide" && eval "$(zoxide init zsh)"
 
-# load cargo env
-test -f "$HOME/.cargo/env" && source "$HOME/.cargo/env"
+# fnm
+test -x "$BREW_PREFIX/bin/fnm" && eval "$(fnm env --use-on-cd --shell zsh)"
 
 # aliases
 alias c='clear'
