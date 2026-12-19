@@ -43,6 +43,15 @@ if [ "$SKIP_BREW" -eq 0 ]; then
   log "Installing Homebrew packages"
   echo "This can take 15-30 minutes on a fresh machine. Homebrew updates itself and"
   echo "clones taps first, then installs packages. Some casks may ask for your password."
+  # Casks often need admin rights. Ask once up front and keep the credential
+  # alive for the duration of the run so installs don't stall on hidden prompts.
+  if sudo -v; then
+    ( while true; do sudo -n true; sleep 50; kill -0 "$$" 2>/dev/null || exit; done ) &
+    SUDO_KEEPALIVE_PID=$!
+    trap 'kill "$SUDO_KEEPALIVE_PID" 2>/dev/null || true' EXIT
+  else
+    echo "warn: no admin rights; some casks may fail to install" >&2
+  fi
   # Mac App Store apps are intentionally not managed here; skip any `mas` lines.
   TMP_BREWFILE="$(mktemp -d)/Brewfile"
   grep -v '^mas ' "$BREWFILE" > "$TMP_BREWFILE"
