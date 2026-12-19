@@ -41,10 +41,16 @@ fi
 # 3. Packages
 if [ "$SKIP_BREW" -eq 0 ]; then
   log "Installing Homebrew packages"
+  echo "This can take 15-30 minutes on a fresh machine. Homebrew updates itself and"
+  echo "clones taps first, then installs packages. Some casks may ask for your password."
   # Mac App Store apps are intentionally not managed here; skip any `mas` lines.
   TMP_BREWFILE="$(mktemp -d)/Brewfile"
   grep -v '^mas ' "$BREWFILE" > "$TMP_BREWFILE"
-  brew bundle install --file "$TMP_BREWFILE" || echo "Some packages failed; review the output above."
+  if ! brew bundle install --verbose --file "$TMP_BREWFILE"; then
+    echo "Some packages failed to install. Entries still missing:" >&2
+    brew bundle check --verbose --file "$TMP_BREWFILE" >&2 || true
+    echo "Re-run: brew bundle install --verbose --file $BREWFILE" >&2
+  fi
 fi
 
 # 4. Symlinks with stow (move conflicting real files aside first)
