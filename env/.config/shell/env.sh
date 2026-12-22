@@ -49,4 +49,5 @@ fi
 export DOTNET_ROOT="$BREW_PREFIX/opt/dotnet/libexec"
 
 test -d "$HOME/bin" && export PATH=$PATH:$HOME/bin
+test -d "$HOME/.local/bin" && export PATH=$PATH:$HOME/.local/bin
 export PATH=/usr/local/sbin:$PATH

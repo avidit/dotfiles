@@ -53,6 +53,7 @@ end
 set -x DOTNET_ROOT "$BREW_PREFIX/opt/dotnet/libexec"
 
 test -d $HOME/bin ; and set -x PATH $HOME/bin $PATH
+test -d $HOME/.local/bin ; and set -x PATH $HOME/.local/bin $PATH
 
 set -g fish_user_paths "/usr/local/sbin" $fish_user_paths
 
